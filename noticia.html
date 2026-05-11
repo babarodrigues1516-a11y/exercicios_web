@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notícias Online</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        /* CABEÇALHO */
+        header{
+            background:#003366;
+            color:white;
+            padding:20px;
+        }
+
+        .logo{
+            display:flex;
+            align-items:center;
+            gap:15px;
+        }
+
+        /* LOGOTIPO */
+        .logo img{
+            width:80px;
+            height:80px;
+            object-fit:cover;
+            border-radius:50%;
+            background:white;
+            padding:5px;
+        }
+
+        /* MENU */
+        nav{
+            background:#0055aa;
+            padding:15px;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            justify-content:center;
+            gap:30px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:yellow;
+        }
+
+        /* CONTEÚDO */
+        .container{
+            display:flex;
+            gap:20px;
+            padding:20px;
+        }
+
+        main{
+            flex:3;
+        }
+
+        article{
+            background:white;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:10px;
+            box-shadow:0 0 5px rgba(0,0,0,0.2);
+        }
+
+        article h2{
+            color:#003366;
+            margin-bottom:10px;
+        }
+
+        article p{
+            margin-bottom:15px;
+            line-height:1.6;
+        }
+
+        /* BOTÕES */
+        article a{
+            display:inline-block;
+            background:#0055aa;
+            color:white;
+            text-decoration:none;
+            padding:10px 15px;
+            border-radius:5px;
+            transition:0.3s;
+        }
+
+        article a:hover{
+            background:#003366;
+        }
+
+        /* BARRA LATERAL */
+        aside{
+            flex:1;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 5px rgba(0,0,0,0.2);
+            height:fit-content;
+        }
+
+        aside h3{
+            color:#003366;
+            margin-bottom:15px;
+        }
+
+        aside ul{
+            padding-left:20px;
+        }
+
+        aside li{
+            margin-bottom:10px;
+        }
+
+        /* RODAPÉ */
+        footer{
+            background:#003366;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+        /* RESPONSIVO */
+        @media(max-width:768px){
+
+            .container{
+                flex-direction:column;
+            }
+
+            .logo{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            nav ul{
+                flex-direction:column;
+                gap:10px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <div class="logo">
+
+            <!-- SUA LOGO -->
+            <img src="photo.png" alt="Logotipo do Site">
+
+            <div>
+                <h1>Notícias Online</h1>
+                <p>Portal de Informação e Tecnologia</p>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- MENU -->
+    <nav>
+
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Artigos</a></li>
+            <li><a href="#">Tecnologia</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- CONTEÚDO -->
+    <div class="container">
+
+        <!-- ARTIGOS -->
+        <main>
+
+            <!-- ARTIGO 1 -->
+            <article>
+
+                <h2>Políticas Públicas e Inclusão Digital</h2>
+
+                <p>
+                    Estudo sobre políticas públicas voltadas para inclusão digital
+                    e acessibilidade tecnológica.
+                </p>
+
+                <a href="https://www.producaoonline.org.br/rpo/article/view/4342" target="_blank">
+                    Acessar Artigo
+                </a>
+
+            </article>
+
+            <!-- ARTIGO 2 -->
+            <article>
+
+                <h2>Inclusão e Acessibilidade Digital</h2>
+
+                <p>
+                    Pesquisa acadêmica relacionada à inclusão social,
+                    educação e acessibilidade digital.
+                </p>
+
+                <a href="https://d1wqtxts1xzle7.cloudfront.net/81022838/15220-libre.pdf" target="_blank">
+                    Acessar PDF
+                </a>
+
+            </article>
+
+            <!-- ARTIGO 3 -->
+            <article>
+
+                <h2>Research, Society and Development</h2>
+
+                <p>
+                    Artigo científico sobre tecnologia,
+                    educação e desenvolvimento.
+                </p>
+
+                <a href="https://rsdjournal.org/rsd/article/view/14180" target="_blank">
+                    Acessar Artigo
+                </a>
+
+            </article>
+
+        </main>
+
+        <!-- BARRA LATERAL -->
+        <aside>
+
+            <h3>Últimas Notícias</h3>
+
+            <ul>
+                <li>Inclusão digital nas escolas</li>
+                <li>Avanços tecnológicos</li>
+                <li>Educação online em crescimento</li>
+                <li>Ferramentas acessíveis para estudantes</li>
+            </ul>
+
+        </aside>
+
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>
+            © 2026 Notícias Online - Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
